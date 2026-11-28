@@ -1,0 +1,11 @@
+# Local SQLite database and its write-ahead log files
+data.sqlite
+data.sqlite-shm
+data.sqlite-wal
+
+# Local secrets and editor/OS noise
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

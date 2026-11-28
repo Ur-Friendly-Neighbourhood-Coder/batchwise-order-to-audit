@@ -1,0 +1,22 @@
+TO OPEN THE APP
+
+Option A — from VS Code:
+1. In VS Code, use File > Open Folder and open this order-to-audit folder.
+2. Press Ctrl+Shift+P, type Tasks: Run Task, then choose “Batchwise: start app”.
+3. Leave the VS Code terminal running and open http://localhost:4173 in your browser.
+4. Choose a demo role, keep the password “demo123”, and click Continue.
+5. Choose “Try sample journey” to load example data, or use the forms to enter your own dummy data.
+
+Option B — from File Explorer:
+1. Double-click START-APP.bat.
+2. Leave the black server window open while using the app.
+3. Your browser should open the app at http://localhost:4173.
+
+If a message says Node.js was not found, install Node.js 24 or newer.
+If you see “address already in use”, the app is already running in another window.
+Use that running app at http://localhost:4173, or stop it with Ctrl+C in its
+terminal before starting again. To stop a VS Code task, focus its Terminal and
+press Ctrl+C. To stop START-APP.bat, focus its black server window and press Ctrl+C.
+
+The files ending in .js, .html, and .css are the app's source code. You do not
+need to open or edit them just to run the demo.
